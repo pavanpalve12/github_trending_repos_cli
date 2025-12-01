@@ -41,7 +41,8 @@ def _build_parser():
     parser.add_argument(
         "--verbose", "-v",
         action = "store_true",
-        help = "show detailed request and debug information."
+        help = "show detailed request and debug information.",
+        default = False
     )
 
     return parser
@@ -52,7 +53,7 @@ def parse_user_input():
         args = parser.parse_args()
         user_input_dict = vars(args)
     except SystemExit:
-        print("Incorrect user input provided.")
+        print(f"\n{"-"*50}\n{"Incorrect user input provided.".upper()}\n{"-"*50}\n")
         parser.print_help()
         exit(1)
     else:
