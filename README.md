@@ -4,7 +4,14 @@
         <img src = "/Users/pavan/Workspace/00-Tech-Workspace/github/github_trending_repos_cli/dev_logo.png" alt = "Logo", width = "40", height = "40" align = "left">
     </a>
 </h1> 
-
+<a href="https://roadmap.sh/projects/github-trending-cli" target="_blank">
+  <img 
+    src="/Users/pavan/Workspace/00-Tech-Workspace/github/github_trending_repos_cli/demo_script/trending_repos_cli_demo.gif" 
+    alt="Preview"
+    width="800" 
+    height="400"
+  >
+</a>
 ---
 # Description
 > A lightweight CLI that retrieves **trending public repositories** using the GitHub REST API. Supports duration filters (day, week, month, year), result limits, sorting by stars, JSON parsing, and clean terminal output. Built with robust error handling and modular architecture for easy extension.
