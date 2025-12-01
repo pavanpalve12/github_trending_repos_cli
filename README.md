@@ -1,12 +1,11 @@
 <h1 align = "center">
     GitHub Trending Repositories - CLI Based Tool
     <a href = "https://github.com/pavanpalve12">
-        <img src = "/Users/pavan/Workspace/00-Tech-Workspace/github/github_trending_repos_cli/dev_logo.png" alt = "Logo", width = "40", height = "40" align = "left">
+        <img src = "https://github.com/pavanpalve12/github_trending_repos_cli/blob/2b125a9ac737502d039d345b0c89705123a96a38/dev_logo.png" alt = "Logo", width = "40", height = "40" align = "left">
     </a>
 </h1> 
 <a href="https://roadmap.sh/projects/github-trending-cli" target="_blank">
-  <img 
-    src="/Users/pavan/Workspace/00-Tech-Workspace/github/github_trending_repos_cli/demo_script/trending_repos_cli_demo.gif" 
+  <img src="https://github.com/pavanpalve12/github_trending_repos_cli/blob/2b125a9ac737502d039d345b0c89705123a96a38/demo_script/trending_repos_cli_demo.gif" 
     alt="Preview"
     width="800" 
     height="400"
