@@ -36,7 +36,7 @@ def _format_repo_data(repo_items, reqd_props) -> list:
         temp = {
                 key: str(item.get(key)).encode("ascii", "ignore").decode().strip()[:30]\
                 if key == "description" and item.get(key)\
-                else str(item.get(key)).encode("ascii", "ignore").decode().strip()[:30]
+                else str(item.get(key)).encode("ascii", "ignore").decode().strip()[:20]
                 for key in reqd_props
         }
         temp["num"] = f"{idx:03d}"
